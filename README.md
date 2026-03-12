@@ -1,33 +1,6 @@
 # MMP_Tracker — Multi-Camera Multiple People Tracker
 
-A complete implementation of the **Global Graph-Based Multi-Camera People Tracking** pipeline from the ICCV 2021 Workshop methodology.
-
----
-
-## Project Structure
-
-```
-MMP_Tracker/
-├── main.py                     # Entry point — runs the full pipeline
-├── requirements.txt            # Python dependencies
-├── configs/
-│   └── camera_params.yaml      # Camera paths, homography points, hyper-params
-├── models/
-│   ├── yolov8n.pt              # YOLOv8 weights (auto-downloaded if missing)
-│   └── reid_osnet.pth          # OSNet Re-ID weights (download separately)
-├── trackers/
-│   ├── single_cam_track.py     # Phase 2: Kalman + Hungarian local tracking
-│   └── multi_cam_assoc.py      # Phase 3: Cross-camera correlation clustering
-├── utils/
-│   ├── detector.py             # YOLOv8 wrapper
-│   ├── extractor.py            # Re-ID embedding (OSNet / ResNet-50 fallback)
-│   ├── homography.py           # Ground-plane projection math
-│   └── visualizer.py           # OpenCV drawing & multi-window display
-└── data/
-    └── videos/                 # Put your .mp4 / .avi files here
-```
-
----
+A complete implementation of the **Global Graph-Based Multi-Camera People Tracking** pipeline 
 
 ## Pipeline Overview
 
